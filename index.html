@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>seance3</title>
+</head>
+<body>
+<h1>FORMULAIRE d'Inscription</h1>
+    <form action="">
+        <label for="name">Nom :</label>
+        <input type="text" id="name" placeholder="votre nom complet" required><br><br>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" placeholder="exemple@gmail.com" required><br><br>
+
+        <label for="password">Mot de passe :</label>
+        <input type="password" id="password" placeholder="" required><br><br>
+
+        <label for="age">Age :</label>
+        <input type="number" id="age" placeholder="votre âge" min="1"><br><br>
+
+        <label for="birthdate">Date de naissance :</label>
+        <input type="date" id="birthdate" placeholder="jj/mm/aaaa" required><br><br>
+
+        <label for="color">couleur prefere :</label>
+        <input type="color" id="color" value="rgb" required><br><br>
+
+        <label for="range">Volume prefere</label>
+        <input type="range" id="range" required><br><br>
+
+        <label for="file">Photo de profil :</label>
+        <input type="file" id="file" accept="image/*" required><br><br>
+
+        <label for="radio">Genre:</label><br>
+        <input type="radio" id="female" name="gender" value="female" required>Femme<br>
+        <input type="radio" id="male" name="gender" value="male" required>Homme<br><br>
+
+        <label for="radio">Centre d'interet :</label><br>
+        <input type="radio" id="Musique" name="Musique" value="Musique" required>Musique<br>
+        <input type="radio" id="sport" name="sport" value="sport" required>Sport<br><br>
+
+
+        <label for="text">Niveau d'étude :</label>
+        <select name="Niveau d'etude">
+        <option value="">--choissisez--</option>
+        <option value="Lycée">Lycée</option>
+        <option value="License">License</option>
+        <option value="Master">Master</option>
+
+    </select><br><br>
+    <div>
+        <label for="textarea">Pourquoi vous inscrire ?</label><br>
+        <textarea name="message" placeholder="Expliquer ici ..."></textarea>
+    </div><br><br>
+    <button type="submit">sinscrire</button>
+    <button type="reset">réinitialiser</button>
+
+    </form><br><br>
+<h2>Image</h2>
+    <figure>
+        <img src="image/customer-1.jpg.jpeg" alt="image souriante">
+        <figcaption>exemple image de profil</figcaption>
+    </figure>
+    <h2>Audio</h2>
+    <audio controls>
+        <source src="musique/snowflake_-_A_Foolish_Game.mp3" type="audio/mpeg">
+    
+    </audio>
+    <h2>Vidéo MP4</h2>
+    <video controls>
+        <source src="video/istockphoto-2148476915-640_adpp_is.mp4" type="video/mp4">
+    </video>
+ <h2>Liste des inscrits (exemple)</h2>
+ <table border="1">
+    <thead>
+        <tr>
+         <th>Nom</th>
+         <th>Email</th>
+         <th>Niveau</th>
+        </tr>
+    </thead> 
+    <tbody>
+        <tr>
+            <td>Amina</td>
+            <td>amina@gmail.com</td>
+            <td>License</td>
+        </tr>
+        <tr>
+            <td>Yacine</td>
+            <td>yacine@gmail.com</td>
+            <td>Master</td>
+        </tr>
+    </tbody>
+    
+ </table>
+
+
+    
+
+    
+</body>
+</html>
